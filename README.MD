@@ -24,16 +24,6 @@ src/
 ├── routes/         # Definição e registro das rotas da API
 ├── types/          # Schemas do TypeBox e tipos TypeScript
 └── server.ts       # Ponto de entrada e configuração do Fastify
-
-## 🛠️ Estrutura do Projeto
-
-```text
-src/
-├── controllers/    # Lógica de negócio por recurso (teams, drivers)
-├── data/           # Fonte de dados estáticos
-├── routes/         # Definição e registro das rotas da API
-├── types/          # Schemas do TypeBox e tipos TypeScript
-└── server.ts       # Ponto de entrada e configuração do Fastify
 ```
 
 ---
@@ -111,7 +101,7 @@ src/
 
 ---
 
-## 🧪 Scripts Disponíveis
+## 🧪 Scripts
 
 - `npm run start:dev`: Executa a aplicação em modo de desenvolvimento (`tsx`).
 - `npm run start:watch`: Executa a aplicação com auto-reload ativado.
@@ -120,17 +110,16 @@ src/
 
 ---
 
-## 🛣️ Próximos Passos (Roadmap)
+## 🛣️ Próximos Passos
 
+- [ ] Implementar as rotas e controller de corridas (`/races` e `/races/:id`).
 - [ ] Adicionar testes automatizados (Vitest + Supertest).
 - [ ] Integrar banco de dados (SQLite / PostgreSQL com Prisma).
-- [ ] Documentação OpenAPI/Swagger gerada automaticamente pelos schemas TypeBox.
 - [ ] Adicionar pipeline de CI/CD via GitHub Actions.
 
 ---
 
 ## 🎬 Evidência de Execução
 
-![alt text](image.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
