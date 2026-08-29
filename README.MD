@@ -1,9 +1,8 @@
-# 🏎️ Formula One API
+# Formula One API
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-blue.style=for-the-badge)
 
 Uma API RESTful simples e modular construída com **TypeScript** e **Fastify**, projetada para fornecer dados sobre equipes, pilotos e corridas de Fórmula 1.
 
